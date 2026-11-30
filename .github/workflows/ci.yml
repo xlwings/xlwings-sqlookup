@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0 # hatch-vcs reads the version from the git tag
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python-version }}
 
