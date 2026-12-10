@@ -60,7 +60,7 @@ EXAMPLES = [
 ]
 
 
-@script
+@script(name="Insert SQLookup sample sheet")
 async def insert_sample_sheet(book: xw.BookAsync):
     """Inserts a new sheet with sample tables and SQLOOKUP formulas."""
     for sheet in book.sheets:
