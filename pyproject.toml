@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "xlwings-sqlookup"
 dynamic = ["version"]
-description = "SQLOOKUP custom function for xlwings Lite: query Excel ranges with SQL"
+description = "SQLOOKUP custom function for xlwings Studio: query Excel ranges with SQL"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]
