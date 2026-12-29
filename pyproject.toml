@@ -23,7 +23,7 @@ Homepage = "https://github.com/xlwings/xlwings-sqlookup"
 Source = "https://github.com/xlwings/xlwings-sqlookup"
 Issues = "https://github.com/xlwings/xlwings-sqlookup/issues"
 
-[project.entry-points.xlwings_lite]
+[project.entry-points.xlwings_studio]
 sqlookup = "xlwings_sqlookup.functions"
 scripts = "xlwings_sqlookup.scripts"
 
